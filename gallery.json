@@ -3874,6 +3874,83 @@
       "addedAt": "2026-11-28T06:01:37.128Z",
       "notes": "",
       "coverPhotoId": "110fa0ad-9162-4dd3-a526-c7216fa8f23b"
+    },
+    {
+      "id": "camellia-library-546166756b752d42656e74656e2028486170707920476f646465737329",
+      "name": "Tafuku-Benten (Happy Goddess)",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "多福弁天"
+      ],
+      "japanese_name": [
+        "多福弁天",
+        "たふくべんてん"
+      ],
+      "size": "Medium",
+      "description": "('Benten-tsubaki'; 'Otafuku-benten'). Pink blotched and edged White. Medium, single. Vigorous, spreading growth. M. (Japan 1956 - E. Satomi, Tokyo).",
+      "display_name": "Tafuku-Benten (Happy Goddess)",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Tafuku-Benten%20(Happy%20Goddess)",
+      "photos": [
+        {
+          "id": "1997393a-cb66-4bf2-874d-ef13d6911f42",
+          "filename": "IMG_3580.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:22",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1039318,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/1997393a-cb66-4bf2-874d-ef13d6911f42/image.jpg",
+          "thumbnailPath": "photos/1997393a-cb66-4bf2-874d-ef13d6911f42/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/1997393a-cb66-4bf2-874d-ef13d6911f42/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/1997393a-cb66-4bf2-874d-ef13d6911f42/thumbnail.jpg"
+        },
+        {
+          "id": "312d5a7c-bf12-41b8-bf34-0bb0e0944d84",
+          "filename": "IMG_3579.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:22",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1093780,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/image.jpg",
+          "thumbnailPath": "photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/thumbnail.jpg"
+        },
+        {
+          "id": "58e88082-b157-4272-b181-f68f251ec33d",
+          "filename": "IMG_3581.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:22",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1019502,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/58e88082-b157-4272-b181-f68f251ec33d/image.jpg",
+          "thumbnailPath": "photos/58e88082-b157-4272-b181-f68f251ec33d/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/58e88082-b157-4272-b181-f68f251ec33d/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/58e88082-b157-4272-b181-f68f251ec33d/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-11-28T06:03:42.462Z",
+      "notes": "",
+      "coverPhotoId": "1997393a-cb66-4bf2-874d-ef13d6911f42"
     }
   ]
 }
