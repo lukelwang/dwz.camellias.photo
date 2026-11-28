@@ -2766,6 +2766,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Sweetie%20Pie",
       "photos": [
         {
+          "id": "e95752fc-3bbe-4e2d-8119-cf8407f9aef2",
+          "filename": "IMG_3577.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:21",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1102674,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/image.jpg",
+          "thumbnailPath": "photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/thumbnail.jpg"
+        },
+        {
           "id": "caef953c-3037-42d8-b06c-ddf3505f905f",
           "filename": "IMG_1880.jpeg",
           "caption": "",
@@ -3021,23 +3038,6 @@
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/47cdcf37-d2cc-4d4f-9ea6-8666ddbb0e77/thumbnail.jpg"
         },
         {
-          "id": "e95752fc-3bbe-4e2d-8119-cf8407f9aef2",
-          "filename": "IMG_3577.jpeg",
-          "caption": "",
-          "takenAt": "2026-11-27T16:21",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1102674,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/image.jpg",
-          "thumbnailPath": "photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/e95752fc-3bbe-4e2d-8119-cf8407f9aef2/thumbnail.jpg"
-        },
-        {
           "id": "c41891e0-d2ba-4002-8807-376997be9885",
           "filename": "IMG_3576.jpeg",
           "caption": "",
@@ -3075,7 +3075,7 @@
       "catalogue": true,
       "addedAt": "2026-10-30T16:44:42.360Z",
       "notes": "",
-      "coverPhotoId": "caef953c-3037-42d8-b06c-ddf3505f905f"
+      "coverPhotoId": "e95752fc-3bbe-4e2d-8119-cf8407f9aef2"
     },
     {
       "id": "camellia-library-537567617220447265616d",
