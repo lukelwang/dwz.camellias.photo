@@ -3896,6 +3896,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Tafuku-Benten%20(Happy%20Goddess)",
       "photos": [
         {
+          "id": "58e88082-b157-4272-b181-f68f251ec33d",
+          "filename": "IMG_3581.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:22",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1019502,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/58e88082-b157-4272-b181-f68f251ec33d/image.jpg",
+          "thumbnailPath": "photos/58e88082-b157-4272-b181-f68f251ec33d/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/58e88082-b157-4272-b181-f68f251ec33d/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/58e88082-b157-4272-b181-f68f251ec33d/thumbnail.jpg"
+        },
+        {
           "id": "1997393a-cb66-4bf2-874d-ef13d6911f42",
           "filename": "IMG_3580.jpeg",
           "caption": "",
@@ -3928,29 +3945,12 @@
           "thumbnailPath": "photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/thumbnail.jpg",
           "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/image.jpg",
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/312d5a7c-bf12-41b8-bf34-0bb0e0944d84/thumbnail.jpg"
-        },
-        {
-          "id": "58e88082-b157-4272-b181-f68f251ec33d",
-          "filename": "IMG_3581.jpeg",
-          "caption": "",
-          "takenAt": "2026-11-27T16:22",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1019502,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/58e88082-b157-4272-b181-f68f251ec33d/image.jpg",
-          "thumbnailPath": "photos/58e88082-b157-4272-b181-f68f251ec33d/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/58e88082-b157-4272-b181-f68f251ec33d/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/58e88082-b157-4272-b181-f68f251ec33d/thumbnail.jpg"
         }
       ],
       "catalogue": true,
       "addedAt": "2026-11-28T06:03:42.462Z",
       "notes": "",
-      "coverPhotoId": "1997393a-cb66-4bf2-874d-ef13d6911f42"
+      "coverPhotoId": "58e88082-b157-4272-b181-f68f251ec33d"
     }
   ]
 }
