@@ -4002,6 +4002,64 @@
       "addedAt": "2026-11-28T06:03:42.462Z",
       "notes": "",
       "coverPhotoId": "58e88082-b157-4272-b181-f68f251ec33d"
+    },
+    {
+      "id": "camellia-library-44656d692d5461737365",
+      "name": "Demi-Tasse",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "咖啡杯",
+        "迪米泰西"
+      ],
+      "japanese_name": [],
+      "size": "Small to medium",
+      "description": "Peach blossom Pink. Small to medium, semidouble of hose-in-hose form with row of petaloids between petals. Vigorous, compact, upright growth. M. (U.S. 1962 - McCaskill).",
+      "display_name": "Demi-Tasse",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Demi-Tasse",
+      "photos": [
+        {
+          "id": "d9b25ca4-6b28-4a9f-bab2-1c269f37f690",
+          "filename": "IMG_3588.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:24",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1000894,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/d9b25ca4-6b28-4a9f-bab2-1c269f37f690/image.jpg",
+          "thumbnailPath": "photos/d9b25ca4-6b28-4a9f-bab2-1c269f37f690/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/d9b25ca4-6b28-4a9f-bab2-1c269f37f690/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/d9b25ca4-6b28-4a9f-bab2-1c269f37f690/thumbnail.jpg"
+        },
+        {
+          "id": "53ec4189-9c41-4bec-98ef-5f8875c766b6",
+          "filename": "IMG_3587.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:24",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 978930,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/53ec4189-9c41-4bec-98ef-5f8875c766b6/image.jpg",
+          "thumbnailPath": "photos/53ec4189-9c41-4bec-98ef-5f8875c766b6/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/53ec4189-9c41-4bec-98ef-5f8875c766b6/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/53ec4189-9c41-4bec-98ef-5f8875c766b6/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-11-28T06:06:24.613Z",
+      "notes": "",
+      "coverPhotoId": "d9b25ca4-6b28-4a9f-bab2-1c269f37f690"
     }
   ]
 }
