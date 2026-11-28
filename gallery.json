@@ -863,6 +863,23 @@
           "thumbnailPath": "photos/bbc48003-fc33-4f05-803c-479d44d91c60/thumbnail.jpg",
           "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/bbc48003-fc33-4f05-803c-479d44d91c60/image.jpg",
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/bbc48003-fc33-4f05-803c-479d44d91c60/thumbnail.jpg"
+        },
+        {
+          "id": "f11c2421-ebe9-453b-8e6c-14e40038d024",
+          "filename": "IMG_3584.jpeg",
+          "caption": "",
+          "takenAt": "2026-11-27T16:24",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1034985,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/f11c2421-ebe9-453b-8e6c-14e40038d024/image.jpg",
+          "thumbnailPath": "photos/f11c2421-ebe9-453b-8e6c-14e40038d024/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/f11c2421-ebe9-453b-8e6c-14e40038d024/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/f11c2421-ebe9-453b-8e6c-14e40038d024/thumbnail.jpg"
         }
       ],
       "catalogue": true,
