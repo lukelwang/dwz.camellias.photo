@@ -3389,6 +3389,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Demi-Tasse",
       "photos": [
         {
+          "id": "8adf5542-6ded-4065-86c0-bbffe93789ed",
+          "filename": "IMG_3765.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-04T09:48",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1112655,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/8adf5542-6ded-4065-86c0-bbffe93789ed/image.jpg",
+          "thumbnailPath": "photos/8adf5542-6ded-4065-86c0-bbffe93789ed/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/8adf5542-6ded-4065-86c0-bbffe93789ed/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/8adf5542-6ded-4065-86c0-bbffe93789ed/thumbnail.jpg"
+        },
+        {
           "id": "d9b25ca4-6b28-4a9f-bab2-1c269f37f690",
           "filename": "IMG_3588.jpeg",
           "caption": "",
@@ -3423,23 +3440,6 @@
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/53ec4189-9c41-4bec-98ef-5f8875c766b6/thumbnail.jpg"
         },
         {
-          "id": "8adf5542-6ded-4065-86c0-bbffe93789ed",
-          "filename": "IMG_3765.jpeg",
-          "caption": "",
-          "takenAt": "2026-12-04T09:48",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1112655,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/8adf5542-6ded-4065-86c0-bbffe93789ed/image.jpg",
-          "thumbnailPath": "photos/8adf5542-6ded-4065-86c0-bbffe93789ed/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/8adf5542-6ded-4065-86c0-bbffe93789ed/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/8adf5542-6ded-4065-86c0-bbffe93789ed/thumbnail.jpg"
-        },
-        {
           "id": "042064c6-e2dc-40c6-af61-138d3de5eb6f",
           "filename": "IMG_1288.jpeg",
           "caption": "",
@@ -3460,7 +3460,7 @@
       "catalogue": true,
       "addedAt": "2026-11-28T06:06:24.613Z",
       "notes": "",
-      "coverPhotoId": "d9b25ca4-6b28-4a9f-bab2-1c269f37f690"
+      "coverPhotoId": "8adf5542-6ded-4065-86c0-bbffe93789ed"
     },
     {
       "id": "camellia-library-526f6b756b6173656e",
