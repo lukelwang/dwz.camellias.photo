@@ -4904,6 +4904,49 @@
       "addedAt": "2026-12-20T03:15:59.027Z",
       "notes": "",
       "coverPhotoId": "3f50eaa8-c31c-46ae-b70f-e83f4ace549e"
+    },
+    {
+      "id": "camellia-library-53686f77612d4e6f2d48696b617269",
+      "name": "Showa-No-Hikari",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "昭和之光"
+      ],
+      "japanese_name": [
+        "昭和の光",
+        "しょうわのひかり"
+      ],
+      "size": "Medium",
+      "description": "Pink striped Rose. Medium, single with extremely flared stamens. Medium, upright growth. M-L. (Sport of Japonica 'Yamato-nishiki'). See Higo.",
+      "display_name": "Showa-No-Hikari",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Showa-No-Hikari",
+      "photos": [
+        {
+          "id": "7e767e25-3d45-4eef-a83a-da31bfd1fa79",
+          "filename": "IMG_4121.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-17T10:19",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1068131,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/7e767e25-3d45-4eef-a83a-da31bfd1fa79/image.jpg",
+          "thumbnailPath": "photos/7e767e25-3d45-4eef-a83a-da31bfd1fa79/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/7e767e25-3d45-4eef-a83a-da31bfd1fa79/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/7e767e25-3d45-4eef-a83a-da31bfd1fa79/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:16:45.341Z",
+      "notes": "",
+      "coverPhotoId": "7e767e25-3d45-4eef-a83a-da31bfd1fa79"
     }
   ]
 }
