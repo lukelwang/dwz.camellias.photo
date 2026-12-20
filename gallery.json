@@ -4452,6 +4452,63 @@
       "addedAt": "2026-12-20T03:08:47.846Z",
       "notes": "",
       "coverPhotoId": "a9819272-2f7c-4d88-8e39-176fd4259b1a"
+    },
+    {
+      "id": "camellia-library-52656420486f74",
+      "name": "Red Hot",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "赤热"
+      ],
+      "japanese_name": [],
+      "size": "Large",
+      "description": "Bright Red occasionally with one or two small White petals in center. Large, full peony form. Upright, compact growth. M. (U.S. 1959 - Hudson).",
+      "display_name": "Red Hot",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Red%20Hot",
+      "photos": [
+        {
+          "id": "1f6bf9c7-68bf-4eb8-9326-f92f1d457f01",
+          "filename": "IMG_4198.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-19T16:42",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 984739,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/1f6bf9c7-68bf-4eb8-9326-f92f1d457f01/image.jpg",
+          "thumbnailPath": "photos/1f6bf9c7-68bf-4eb8-9326-f92f1d457f01/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/1f6bf9c7-68bf-4eb8-9326-f92f1d457f01/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/1f6bf9c7-68bf-4eb8-9326-f92f1d457f01/thumbnail.jpg"
+        },
+        {
+          "id": "df04f0f7-38bf-4c42-9bfd-3528c3f3c471",
+          "filename": "IMG_4199.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-19T16:42",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 972443,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/df04f0f7-38bf-4c42-9bfd-3528c3f3c471/image.jpg",
+          "thumbnailPath": "photos/df04f0f7-38bf-4c42-9bfd-3528c3f3c471/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/df04f0f7-38bf-4c42-9bfd-3528c3f3c471/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/df04f0f7-38bf-4c42-9bfd-3528c3f3c471/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:09:41.700Z",
+      "notes": "",
+      "coverPhotoId": "1f6bf9c7-68bf-4eb8-9326-f92f1d457f01"
     }
   ]
 }
