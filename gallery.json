@@ -4769,6 +4769,97 @@
       "addedAt": "2026-12-20T03:12:36.910Z",
       "notes": "",
       "coverPhotoId": "018ecaba-e7d8-4c21-93f8-8f8af10c9941"
+    },
+    {
+      "id": "camellia-library-53756e6e792053696465",
+      "name": "Sunny Side",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "向阳方位"
+      ],
+      "japanese_name": [],
+      "size": "Small to medium",
+      "description": "White at center blending to Pink at edge. Small to medium, single. Average, compact, upright growth. E-M. (U.S. 1990 - Nuccio's).",
+      "display_name": "Sunny Side",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Sunny%20Side",
+      "photos": [
+        {
+          "id": "c056321f-6ec9-4eb1-b31e-031815b91add",
+          "filename": "IMG_4097.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-16T10:18",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 939143,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/c056321f-6ec9-4eb1-b31e-031815b91add/image.jpg",
+          "thumbnailPath": "photos/c056321f-6ec9-4eb1-b31e-031815b91add/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/c056321f-6ec9-4eb1-b31e-031815b91add/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/c056321f-6ec9-4eb1-b31e-031815b91add/thumbnail.jpg"
+        },
+        {
+          "id": "669d7201-4f15-4f69-b8e9-6904ea414b2d",
+          "filename": "IMG_4096.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-16T10:17",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1058860,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/669d7201-4f15-4f69-b8e9-6904ea414b2d/image.jpg",
+          "thumbnailPath": "photos/669d7201-4f15-4f69-b8e9-6904ea414b2d/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/669d7201-4f15-4f69-b8e9-6904ea414b2d/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/669d7201-4f15-4f69-b8e9-6904ea414b2d/thumbnail.jpg"
+        },
+        {
+          "id": "806bb8d8-6005-431c-9c86-43b0795f78a4",
+          "filename": "IMG_3989.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T16:08",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 672129,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/806bb8d8-6005-431c-9c86-43b0795f78a4/image.jpg",
+          "thumbnailPath": "photos/806bb8d8-6005-431c-9c86-43b0795f78a4/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/806bb8d8-6005-431c-9c86-43b0795f78a4/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/806bb8d8-6005-431c-9c86-43b0795f78a4/thumbnail.jpg"
+        },
+        {
+          "id": "df56f1ef-13af-4a16-b5ea-0d135b124aff",
+          "filename": "IMG_3988.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T16:08",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 740021,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/df56f1ef-13af-4a16-b5ea-0d135b124aff/image.jpg",
+          "thumbnailPath": "photos/df56f1ef-13af-4a16-b5ea-0d135b124aff/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/df56f1ef-13af-4a16-b5ea-0d135b124aff/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/df56f1ef-13af-4a16-b5ea-0d135b124aff/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:14:55.963Z",
+      "notes": "",
+      "coverPhotoId": "c056321f-6ec9-4eb1-b31e-031815b91add"
     }
   ]
 }
