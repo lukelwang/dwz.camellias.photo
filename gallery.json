@@ -5284,6 +5284,98 @@
       "addedAt": "2026-12-20T03:23:36.777Z",
       "notes": "",
       "coverPhotoId": "61e27ad8-fee0-40d6-a05b-0193fa0e7212"
+    },
+    {
+      "id": "camellia-library-477261706520536f6461",
+      "name": "Grape Soda",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "紫苏达",
+        "葡萄美酒"
+      ],
+      "japanese_name": [],
+      "size": "Small to medium",
+      "description": "Lavender to Lavender Red. Small to medium, single. Vigorous, open, upright growth. M. (U.S. 1988 - Nuccio's).",
+      "display_name": "Grape Soda",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Grape%20Soda",
+      "photos": [
+        {
+          "id": "ff85aa82-b048-4df0-8090-96b5da264e53",
+          "filename": "IMG_3667.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-01T16:49",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1158270,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/ff85aa82-b048-4df0-8090-96b5da264e53/image.jpg",
+          "thumbnailPath": "photos/ff85aa82-b048-4df0-8090-96b5da264e53/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/ff85aa82-b048-4df0-8090-96b5da264e53/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/ff85aa82-b048-4df0-8090-96b5da264e53/thumbnail.jpg"
+        },
+        {
+          "id": "9d0538db-8fa1-4861-a814-9ce2daa7a001",
+          "filename": "IMG_3668.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-01T16:49",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1185703,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/9d0538db-8fa1-4861-a814-9ce2daa7a001/image.jpg",
+          "thumbnailPath": "photos/9d0538db-8fa1-4861-a814-9ce2daa7a001/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9d0538db-8fa1-4861-a814-9ce2daa7a001/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9d0538db-8fa1-4861-a814-9ce2daa7a001/thumbnail.jpg"
+        },
+        {
+          "id": "5e2ad078-6eb4-4e77-8ecd-f8f053c82781",
+          "filename": "IMG_3669.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-01T16:49",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1144210,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/5e2ad078-6eb4-4e77-8ecd-f8f053c82781/image.jpg",
+          "thumbnailPath": "photos/5e2ad078-6eb4-4e77-8ecd-f8f053c82781/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/5e2ad078-6eb4-4e77-8ecd-f8f053c82781/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/5e2ad078-6eb4-4e77-8ecd-f8f053c82781/thumbnail.jpg"
+        },
+        {
+          "id": "74687341-3ab5-488e-9fb7-291f3bc7d46e",
+          "filename": "IMG_3673.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-01T16:50",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1116921,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/74687341-3ab5-488e-9fb7-291f3bc7d46e/image.jpg",
+          "thumbnailPath": "photos/74687341-3ab5-488e-9fb7-291f3bc7d46e/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/74687341-3ab5-488e-9fb7-291f3bc7d46e/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/74687341-3ab5-488e-9fb7-291f3bc7d46e/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:26:29.659Z",
+      "notes": "",
+      "coverPhotoId": "ff85aa82-b048-4df0-8090-96b5da264e53"
     }
   ]
 }
