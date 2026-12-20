@@ -4185,6 +4185,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Ferris%20Wheel",
       "photos": [
         {
+          "id": "9f7cc86e-9c4d-406d-987d-2fd065c25307",
+          "filename": "IMG_4007.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T16:16",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 731278,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/image.jpg",
+          "thumbnailPath": "photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/thumbnail.jpg"
+        },
+        {
           "id": "f9d7e6ed-08a5-466f-8f0a-b989e7dfa76d",
           "filename": "IMG_4201.jpeg",
           "caption": "",
@@ -4268,23 +4285,6 @@
           "thumbnailPath": "photos/aef080e6-90ec-4c73-b601-249d0741226c/thumbnail.jpg",
           "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/aef080e6-90ec-4c73-b601-249d0741226c/image.jpg",
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/aef080e6-90ec-4c73-b601-249d0741226c/thumbnail.jpg"
-        },
-        {
-          "id": "9f7cc86e-9c4d-406d-987d-2fd065c25307",
-          "filename": "IMG_4007.jpeg",
-          "caption": "",
-          "takenAt": "2026-12-13T16:16",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 731278,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/image.jpg",
-          "thumbnailPath": "photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9f7cc86e-9c4d-406d-987d-2fd065c25307/thumbnail.jpg"
         },
         {
           "id": "7fb662e2-bbb9-4a52-afb2-2248845bc44d",
@@ -4375,7 +4375,7 @@
       "catalogue": true,
       "addedAt": "2026-12-20T02:51:47.942Z",
       "notes": "",
-      "coverPhotoId": "f9d7e6ed-08a5-466f-8f0a-b989e7dfa76d"
+      "coverPhotoId": "9f7cc86e-9c4d-406d-987d-2fd065c25307"
     }
   ]
 }
