@@ -4509,6 +4509,61 @@
       "addedAt": "2026-12-20T03:09:41.700Z",
       "notes": "",
       "coverPhotoId": "1f6bf9c7-68bf-4eb8-9326-f92f1d457f01"
+    },
+    {
+      "id": "camellia-library-52656420446576696c2056617269656761746564",
+      "name": "Red Devil Variegated",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [],
+      "japanese_name": [],
+      "size": "",
+      "description": "Red variegated White variation of 'Red Devil.'.",
+      "display_name": "Red Devil Variegated",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Red%20Devil%20Variegated",
+      "photos": [
+        {
+          "id": "0d0d8c0c-45b0-49dd-a5d0-6cee3655a04e",
+          "filename": "IMG_4148.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-18T13:06",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 864990,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/0d0d8c0c-45b0-49dd-a5d0-6cee3655a04e/image.jpg",
+          "thumbnailPath": "photos/0d0d8c0c-45b0-49dd-a5d0-6cee3655a04e/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0d0d8c0c-45b0-49dd-a5d0-6cee3655a04e/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0d0d8c0c-45b0-49dd-a5d0-6cee3655a04e/thumbnail.jpg"
+        },
+        {
+          "id": "020dae5f-04fc-4f4d-a11e-5507e27dd44f",
+          "filename": "IMG_4149.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-18T13:07",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 733114,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/020dae5f-04fc-4f4d-a11e-5507e27dd44f/image.jpg",
+          "thumbnailPath": "photos/020dae5f-04fc-4f4d-a11e-5507e27dd44f/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/020dae5f-04fc-4f4d-a11e-5507e27dd44f/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/020dae5f-04fc-4f4d-a11e-5507e27dd44f/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:10:30.794Z",
+      "notes": "",
+      "coverPhotoId": "0d0d8c0c-45b0-49dd-a5d0-6cee3655a04e"
     }
   ]
 }
