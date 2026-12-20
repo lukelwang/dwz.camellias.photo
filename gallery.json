@@ -5124,6 +5124,98 @@
       "addedAt": "2026-12-20T03:18:33.942Z",
       "notes": "",
       "coverPhotoId": "6fbbb966-7e15-4502-8175-13d2364f804d"
+    },
+    {
+      "id": "camellia-library-486177616969",
+      "name": "Hawaii",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "夏威夷",
+        "夏威尔"
+      ],
+      "japanese_name": [],
+      "size": "Medium to large",
+      "description": "Pale Pink. Medium to large, peony form with fimbriated petals. (Sport of Japonica 'C. M. Wilson'). (Variations of this cultivar include Japonicas 'Hawaiian Bride' and 'Kona'). (U.S. 1961 - Hamilton and Clark Nsy., Upland, CA).",
+      "display_name": "Hawaii",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Hawaii",
+      "photos": [
+        {
+          "id": "61e27ad8-fee0-40d6-a05b-0193fa0e7212",
+          "filename": "IMG_3997.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T16:14",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 897910,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/61e27ad8-fee0-40d6-a05b-0193fa0e7212/image.jpg",
+          "thumbnailPath": "photos/61e27ad8-fee0-40d6-a05b-0193fa0e7212/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/61e27ad8-fee0-40d6-a05b-0193fa0e7212/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/61e27ad8-fee0-40d6-a05b-0193fa0e7212/thumbnail.jpg"
+        },
+        {
+          "id": "e49b4811-f2f7-45f8-a756-7f2ec15ae64b",
+          "filename": "IMG_3998.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T16:14",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 949109,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/e49b4811-f2f7-45f8-a756-7f2ec15ae64b/image.jpg",
+          "thumbnailPath": "photos/e49b4811-f2f7-45f8-a756-7f2ec15ae64b/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/e49b4811-f2f7-45f8-a756-7f2ec15ae64b/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/e49b4811-f2f7-45f8-a756-7f2ec15ae64b/thumbnail.jpg"
+        },
+        {
+          "id": "b041c471-61ce-41c3-ab92-1cf8d9558778",
+          "filename": "IMG_1316.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-08T12:57",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1052550,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/b041c471-61ce-41c3-ab92-1cf8d9558778/image.jpg",
+          "thumbnailPath": "photos/b041c471-61ce-41c3-ab92-1cf8d9558778/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/b041c471-61ce-41c3-ab92-1cf8d9558778/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/b041c471-61ce-41c3-ab92-1cf8d9558778/thumbnail.jpg"
+        },
+        {
+          "id": "bf804430-23ad-4150-ac6c-2277aa788547",
+          "filename": "IMG_1303.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-05T16:30",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1200838,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/bf804430-23ad-4150-ac6c-2277aa788547/image.jpg",
+          "thumbnailPath": "photos/bf804430-23ad-4150-ac6c-2277aa788547/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/bf804430-23ad-4150-ac6c-2277aa788547/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/bf804430-23ad-4150-ac6c-2277aa788547/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:23:36.777Z",
+      "notes": "",
+      "coverPhotoId": "61e27ad8-fee0-40d6-a05b-0193fa0e7212"
     }
   ]
 }
