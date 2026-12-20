@@ -4860,6 +4860,50 @@
       "addedAt": "2026-12-20T03:14:55.963Z",
       "notes": "",
       "coverPhotoId": "c056321f-6ec9-4eb1-b31e-031815b91add"
+    },
+    {
+      "id": "camellia-library-4d696b756e692d4e6f2d486f6d617265",
+      "name": "Mikuni-No-Homare",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "御国之誉",
+        "御国"
+      ],
+      "japanese_name": [
+        "御国の誉",
+        "みくにのほまれ"
+      ],
+      "size": "Medium to large",
+      "description": "Veined Pink bordered White. Medium to large, single with flared Pale Yellow stamens. See Higo.",
+      "display_name": "Mikuni-No-Homare",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Mikuni-No-Homare",
+      "photos": [
+        {
+          "id": "3f50eaa8-c31c-46ae-b70f-e83f4ace549e",
+          "filename": "IMG_4055.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-15T15:44",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1147069,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/3f50eaa8-c31c-46ae-b70f-e83f4ace549e/image.jpg",
+          "thumbnailPath": "photos/3f50eaa8-c31c-46ae-b70f-e83f4ace549e/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/3f50eaa8-c31c-46ae-b70f-e83f4ace549e/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/3f50eaa8-c31c-46ae-b70f-e83f4ace549e/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:15:59.027Z",
+      "notes": "",
+      "coverPhotoId": "3f50eaa8-c31c-46ae-b70f-e83f4ace549e"
     }
   ]
 }
