@@ -4585,6 +4585,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Scented%20Sun",
       "photos": [
         {
+          "id": "03ef424a-7bd6-496b-b6c7-0826520f900d",
+          "filename": "IMG_4120.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-17T10:18",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 892028,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/03ef424a-7bd6-496b-b6c7-0826520f900d/image.jpg",
+          "thumbnailPath": "photos/03ef424a-7bd6-496b-b6c7-0826520f900d/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/03ef424a-7bd6-496b-b6c7-0826520f900d/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/03ef424a-7bd6-496b-b6c7-0826520f900d/thumbnail.jpg"
+        },
+        {
           "id": "1c91979a-399f-41c5-a021-d3a6deee7c89",
           "filename": "IMG_4197.jpeg",
           "caption": "",
@@ -4651,29 +4668,12 @@
           "thumbnailPath": "photos/1d6dbaaf-9f7f-4b12-b136-e912db50ccd5/thumbnail.jpg",
           "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/1d6dbaaf-9f7f-4b12-b136-e912db50ccd5/image.jpg",
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/1d6dbaaf-9f7f-4b12-b136-e912db50ccd5/thumbnail.jpg"
-        },
-        {
-          "id": "03ef424a-7bd6-496b-b6c7-0826520f900d",
-          "filename": "IMG_4120.jpeg",
-          "caption": "",
-          "takenAt": "2026-12-17T10:18",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 892028,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/03ef424a-7bd6-496b-b6c7-0826520f900d/image.jpg",
-          "thumbnailPath": "photos/03ef424a-7bd6-496b-b6c7-0826520f900d/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/03ef424a-7bd6-496b-b6c7-0826520f900d/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/03ef424a-7bd6-496b-b6c7-0826520f900d/thumbnail.jpg"
         }
       ],
       "catalogue": true,
       "addedAt": "2026-12-20T03:11:18.454Z",
       "notes": "",
-      "coverPhotoId": "1c91979a-399f-41c5-a021-d3a6deee7c89"
+      "coverPhotoId": "03ef424a-7bd6-496b-b6c7-0826520f900d"
     }
   ]
 }
