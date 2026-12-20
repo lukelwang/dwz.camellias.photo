@@ -4077,6 +4077,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Plugged-In%20Purple",
       "photos": [
         {
+          "id": "0a642ce0-6385-445c-a02f-74d357d21b79",
+          "filename": "IMG_4129.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-17T14:38",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1027564,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/0a642ce0-6385-445c-a02f-74d357d21b79/image.jpg",
+          "thumbnailPath": "photos/0a642ce0-6385-445c-a02f-74d357d21b79/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0a642ce0-6385-445c-a02f-74d357d21b79/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0a642ce0-6385-445c-a02f-74d357d21b79/thumbnail.jpg"
+        },
+        {
           "id": "62e4e479-1f03-46df-9d41-40afff3d593e",
           "filename": "IMG_4213.jpeg",
           "caption": "",
@@ -4128,23 +4145,6 @@
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/4cbd131a-6972-4067-8fe3-a10a9dd8beee/thumbnail.jpg"
         },
         {
-          "id": "0a642ce0-6385-445c-a02f-74d357d21b79",
-          "filename": "IMG_4129.jpeg",
-          "caption": "",
-          "takenAt": "2026-12-17T14:38",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1027564,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/0a642ce0-6385-445c-a02f-74d357d21b79/image.jpg",
-          "thumbnailPath": "photos/0a642ce0-6385-445c-a02f-74d357d21b79/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0a642ce0-6385-445c-a02f-74d357d21b79/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0a642ce0-6385-445c-a02f-74d357d21b79/thumbnail.jpg"
-        },
-        {
           "id": "a023d0c9-54a1-4c00-9a1a-975a146ea5ba",
           "filename": "IMG_4128.jpeg",
           "caption": "",
@@ -4165,7 +4165,7 @@
       "catalogue": true,
       "addedAt": "2026-12-20T02:17:21.668Z",
       "notes": "",
-      "coverPhotoId": "62e4e479-1f03-46df-9d41-40afff3d593e"
+      "coverPhotoId": "0a642ce0-6385-445c-a02f-74d357d21b79"
     }
   ]
 }
