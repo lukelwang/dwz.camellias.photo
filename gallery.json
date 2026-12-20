@@ -4674,6 +4674,101 @@
       "addedAt": "2026-12-20T03:11:18.454Z",
       "notes": "",
       "coverPhotoId": "03ef424a-7bd6-496b-b6c7-0826520f900d"
+    },
+    {
+      "id": "camellia-library-5072696e63657373204d6173616b6f",
+      "name": "Princess Masako",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "雅子妃",
+        "雅子"
+      ],
+      "japanese_name": [
+        "プリンセス雅子",
+        "ぷりんせすまさこ"
+      ],
+      "size": "Medium to large",
+      "description": "White with a Red border and small and large stripes. Medium to large, lotus form semidouble to peony form. Vigorous, initially upright, later spreading growth. M-L. (Sport of Japonica 'Ikari- shibori'). (Japan 1989 - Sôshin Hirai, Saitama Prefecture).",
+      "display_name": "Princess Masako",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Princess%20Masako",
+      "photos": [
+        {
+          "id": "596a50e3-0ba5-4267-8eec-e03e6fa98dc0",
+          "filename": "IMG_4060.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-15T15:46",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1363205,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/596a50e3-0ba5-4267-8eec-e03e6fa98dc0/image.jpg",
+          "thumbnailPath": "photos/596a50e3-0ba5-4267-8eec-e03e6fa98dc0/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/596a50e3-0ba5-4267-8eec-e03e6fa98dc0/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/596a50e3-0ba5-4267-8eec-e03e6fa98dc0/thumbnail.jpg"
+        },
+        {
+          "id": "63829a32-a9fa-4d54-8183-1dce2346af2f",
+          "filename": "IMG_4058.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-15T15:45",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1064334,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/63829a32-a9fa-4d54-8183-1dce2346af2f/image.jpg",
+          "thumbnailPath": "photos/63829a32-a9fa-4d54-8183-1dce2346af2f/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/63829a32-a9fa-4d54-8183-1dce2346af2f/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/63829a32-a9fa-4d54-8183-1dce2346af2f/thumbnail.jpg"
+        },
+        {
+          "id": "018ecaba-e7d8-4c21-93f8-8f8af10c9941",
+          "filename": "IMG_4057.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-15T15:45",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 916668,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/018ecaba-e7d8-4c21-93f8-8f8af10c9941/image.jpg",
+          "thumbnailPath": "photos/018ecaba-e7d8-4c21-93f8-8f8af10c9941/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/018ecaba-e7d8-4c21-93f8-8f8af10c9941/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/018ecaba-e7d8-4c21-93f8-8f8af10c9941/thumbnail.jpg"
+        },
+        {
+          "id": "84abcfe7-6544-447b-83c6-17a149a450d8",
+          "filename": "IMG_1341.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T14:06",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 946805,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/84abcfe7-6544-447b-83c6-17a149a450d8/image.jpg",
+          "thumbnailPath": "photos/84abcfe7-6544-447b-83c6-17a149a450d8/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/84abcfe7-6544-447b-83c6-17a149a450d8/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/84abcfe7-6544-447b-83c6-17a149a450d8/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:12:36.910Z",
+      "notes": "",
+      "coverPhotoId": "596a50e3-0ba5-4267-8eec-e03e6fa98dc0"
     }
   ]
 }
