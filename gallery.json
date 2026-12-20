@@ -5512,6 +5512,97 @@
       "addedAt": "2026-12-20T03:26:29.659Z",
       "notes": "",
       "coverPhotoId": "ff85aa82-b048-4df0-8090-96b5da264e53"
+    },
+    {
+      "id": "camellia-library-53616a696e2042616f7a6875",
+      "name": "Sajin Baozhu",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "洒金宝珠"
+      ],
+      "japanese_name": [],
+      "size": "Small",
+      "description": "Gao & Zhuang, 1989, The Camellia in China, p.53, No.343, colour photo No.201: Small size, 7-8 cm across, anemone form, white with red streaks, 5 large guard petals and a compact centre of white petaloids and golden stamens. Leaves dark green, ovate to broad-ovate, apices acute. Originated in China. Camellias, Y.C. Shen, 2009, p.188, colour photo.",
+      "display_name": "Sajin Baozhu",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Sajin%20Baozhu",
+      "photos": [
+        {
+          "id": "9b873371-e33d-49b7-b1ea-342d4f3f135c",
+          "filename": "IMG_3764.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-04T09:47",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1208412,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/9b873371-e33d-49b7-b1ea-342d4f3f135c/image.jpg",
+          "thumbnailPath": "photos/9b873371-e33d-49b7-b1ea-342d4f3f135c/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9b873371-e33d-49b7-b1ea-342d4f3f135c/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/9b873371-e33d-49b7-b1ea-342d4f3f135c/thumbnail.jpg"
+        },
+        {
+          "id": "4f11aa49-04fa-4b21-baa0-ad5faa9c54f9",
+          "filename": "IMG_3763.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-04T09:47",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 930730,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/4f11aa49-04fa-4b21-baa0-ad5faa9c54f9/image.jpg",
+          "thumbnailPath": "photos/4f11aa49-04fa-4b21-baa0-ad5faa9c54f9/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/4f11aa49-04fa-4b21-baa0-ad5faa9c54f9/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/4f11aa49-04fa-4b21-baa0-ad5faa9c54f9/thumbnail.jpg"
+        },
+        {
+          "id": "515f1966-8b1d-465c-bbf6-663c1a78d4c3",
+          "filename": "IMG_3653.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-01T11:24",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 991154,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/515f1966-8b1d-465c-bbf6-663c1a78d4c3/image.jpg",
+          "thumbnailPath": "photos/515f1966-8b1d-465c-bbf6-663c1a78d4c3/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/515f1966-8b1d-465c-bbf6-663c1a78d4c3/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/515f1966-8b1d-465c-bbf6-663c1a78d4c3/thumbnail.jpg"
+        },
+        {
+          "id": "43ff5c2c-797f-4846-b83c-aa8febb76bad",
+          "filename": "IMG_3652.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-01T11:24",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 979596,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/43ff5c2c-797f-4846-b83c-aa8febb76bad/image.jpg",
+          "thumbnailPath": "photos/43ff5c2c-797f-4846-b83c-aa8febb76bad/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/43ff5c2c-797f-4846-b83c-aa8febb76bad/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/43ff5c2c-797f-4846-b83c-aa8febb76bad/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:30:37.833Z",
+      "notes": "",
+      "coverPhotoId": "9b873371-e33d-49b7-b1ea-342d4f3f135c"
     }
   ]
 }
