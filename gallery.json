@@ -3263,23 +3263,6 @@
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/0f59135a-2243-4926-abb3-a913f607eb6d/thumbnail.jpg"
         },
         {
-          "id": "23b7b861-7b1e-4128-8e26-fb3a5d9ead17",
-          "filename": "IMG_3570.jpeg",
-          "caption": "",
-          "takenAt": "2026-11-27T16:20",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1178201,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/23b7b861-7b1e-4128-8e26-fb3a5d9ead17/image.jpg",
-          "thumbnailPath": "photos/23b7b861-7b1e-4128-8e26-fb3a5d9ead17/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/23b7b861-7b1e-4128-8e26-fb3a5d9ead17/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/23b7b861-7b1e-4128-8e26-fb3a5d9ead17/thumbnail.jpg"
-        },
-        {
           "id": "1bbb7f38-f80d-480c-aa5e-ddd3c1dbf5c8",
           "filename": "IMG_4010.jpeg",
           "caption": "",
