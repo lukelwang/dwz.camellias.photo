@@ -5833,6 +5833,47 @@
       "addedAt": "2026-12-20T03:36:09.541Z",
       "notes": "",
       "coverPhotoId": "485695f1-b9e5-486f-a627-bc01ccdfc6a3"
+    },
+    {
+      "id": "camellia-library-43616e2043616e",
+      "name": "Can Can",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "肯肯",
+        "肯肯艺术"
+      ],
+      "japanese_name": [],
+      "size": "Medium",
+      "description": "Pale Pink with darker veining and darker petal edges. Medium, full peony form. (Sport of Japonica 'Lady Loch'). (Aus. 1961 - Camellia Grove).",
+      "display_name": "Can Can",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Can%20Can",
+      "photos": [
+        {
+          "id": "7a57f7d6-6ff9-43f1-8c70-9efc0000810a",
+          "filename": "IMG_3760.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-04T09:47",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1187647,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/7a57f7d6-6ff9-43f1-8c70-9efc0000810a/image.jpg",
+          "thumbnailPath": "photos/7a57f7d6-6ff9-43f1-8c70-9efc0000810a/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/7a57f7d6-6ff9-43f1-8c70-9efc0000810a/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/7a57f7d6-6ff9-43f1-8c70-9efc0000810a/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:42:42.428Z",
+      "notes": "",
+      "coverPhotoId": "7a57f7d6-6ff9-43f1-8c70-9efc0000810a"
     }
   ]
 }
