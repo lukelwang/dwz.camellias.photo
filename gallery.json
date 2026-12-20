@@ -3363,23 +3363,6 @@
           "thumbnailPath": "photos/36fd3faa-e0ca-40cb-af4e-1985be32ee4b/thumbnail.jpg",
           "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/36fd3faa-e0ca-40cb-af4e-1985be32ee4b/image.jpg",
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/36fd3faa-e0ca-40cb-af4e-1985be32ee4b/thumbnail.jpg"
-        },
-        {
-          "id": "6af2e2a4-c164-4262-b8fa-fa7e4727b86b",
-          "filename": "IMG_3568.jpeg",
-          "caption": "",
-          "takenAt": "2026-11-27T16:19",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1146602,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/6af2e2a4-c164-4262-b8fa-fa7e4727b86b/image.jpg",
-          "thumbnailPath": "photos/6af2e2a4-c164-4262-b8fa-fa7e4727b86b/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/6af2e2a4-c164-4262-b8fa-fa7e4727b86b/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/6af2e2a4-c164-4262-b8fa-fa7e4727b86b/thumbnail.jpg"
         }
       ],
       "catalogue": true,
