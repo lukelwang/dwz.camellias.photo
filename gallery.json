@@ -3244,6 +3244,23 @@
       "reference_url": "https://camellia-nomenclature.github.io/#Rokukasen",
       "photos": [
         {
+          "id": "657546d1-a248-4005-a1b4-cfba58c5a36c",
+          "filename": "IMG_4004.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-13T16:15",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1031660,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/657546d1-a248-4005-a1b4-cfba58c5a36c/image.jpg",
+          "thumbnailPath": "photos/657546d1-a248-4005-a1b4-cfba58c5a36c/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/657546d1-a248-4005-a1b4-cfba58c5a36c/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/657546d1-a248-4005-a1b4-cfba58c5a36c/thumbnail.jpg"
+        },
+        {
           "id": "fe2d1b6c-a353-4a95-8a57-2826e9b3788c",
           "filename": "IMG_1718.jpeg",
           "caption": "",
@@ -3397,23 +3414,6 @@
           "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/b6cb7628-a989-4104-8c7a-ef3def85b1ff/thumbnail.jpg"
         },
         {
-          "id": "657546d1-a248-4005-a1b4-cfba58c5a36c",
-          "filename": "IMG_4004.jpeg",
-          "caption": "",
-          "takenAt": "2026-12-13T16:15",
-          "dateSource": "exif",
-          "dateOffset": "-08:00",
-          "width": 1920,
-          "height": 2560,
-          "size": 1031660,
-          "mime": "image/jpeg",
-          "kind": "personal",
-          "imagePath": "photos/657546d1-a248-4005-a1b4-cfba58c5a36c/image.jpg",
-          "thumbnailPath": "photos/657546d1-a248-4005-a1b4-cfba58c5a36c/thumbnail.jpg",
-          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/657546d1-a248-4005-a1b4-cfba58c5a36c/image.jpg",
-          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/657546d1-a248-4005-a1b4-cfba58c5a36c/thumbnail.jpg"
-        },
-        {
           "id": "00eaa129-a9f0-45fc-a235-465ad4aab500",
           "filename": "IMG_4003.jpeg",
           "caption": "",
@@ -3450,7 +3450,7 @@
       ],
       "catalogue": true,
       "notes": "",
-      "coverPhotoId": "fe2d1b6c-a353-4a95-8a57-2826e9b3788c",
+      "coverPhotoId": "657546d1-a248-4005-a1b4-cfba58c5a36c",
       "addedAt": "2026-10-28T22:23:29Z",
       "registeredYear": 2023
     },
