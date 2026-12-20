@@ -4376,6 +4376,82 @@
       "addedAt": "2026-12-20T02:51:47.942Z",
       "notes": "",
       "coverPhotoId": "9f7cc86e-9c4d-406d-987d-2fd065c25307"
+    },
+    {
+      "id": "camellia-library-436c6f776e",
+      "name": "Clown",
+      "species": "Japonica",
+      "registeredYear": null,
+      "chinese_name": [
+        "滑稽",
+        "小丑",
+        "小花脸"
+      ],
+      "japanese_name": [],
+      "size": "Medium",
+      "description": "Rose Red, clear Red, Dark Red and White in fine stripes. Medium, full peony form. Average growth. M. (U.S. 1960 - Julington).",
+      "display_name": "Clown",
+      "summary_zh": "",
+      "color": "",
+      "form": "",
+      "reference_url": "https://camellia-nomenclature.github.io/#Clown",
+      "photos": [
+        {
+          "id": "a9819272-2f7c-4d88-8e39-176fd4259b1a",
+          "filename": "IMG_4196.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-19T16:41",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1193180,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/a9819272-2f7c-4d88-8e39-176fd4259b1a/image.jpg",
+          "thumbnailPath": "photos/a9819272-2f7c-4d88-8e39-176fd4259b1a/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/a9819272-2f7c-4d88-8e39-176fd4259b1a/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/a9819272-2f7c-4d88-8e39-176fd4259b1a/thumbnail.jpg"
+        },
+        {
+          "id": "f5846cd4-2dd5-4560-a65f-2b6b9eeb6dd1",
+          "filename": "IMG_4119.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-17T10:17",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1027395,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/f5846cd4-2dd5-4560-a65f-2b6b9eeb6dd1/image.jpg",
+          "thumbnailPath": "photos/f5846cd4-2dd5-4560-a65f-2b6b9eeb6dd1/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/f5846cd4-2dd5-4560-a65f-2b6b9eeb6dd1/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/f5846cd4-2dd5-4560-a65f-2b6b9eeb6dd1/thumbnail.jpg"
+        },
+        {
+          "id": "26cd75ab-1807-4dd5-af9c-ae85df1c4f82",
+          "filename": "IMG_4118.jpeg",
+          "caption": "",
+          "takenAt": "2026-12-17T10:17",
+          "dateSource": "exif",
+          "dateOffset": "-08:00",
+          "width": 1920,
+          "height": 2560,
+          "size": 1099324,
+          "mime": "image/jpeg",
+          "kind": "personal",
+          "imagePath": "photos/26cd75ab-1807-4dd5-af9c-ae85df1c4f82/image.jpg",
+          "thumbnailPath": "photos/26cd75ab-1807-4dd5-af9c-ae85df1c4f82/thumbnail.jpg",
+          "src": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/26cd75ab-1807-4dd5-af9c-ae85df1c4f82/image.jpg",
+          "thumbnailSrc": "https://raw.githubusercontent.com/lukelwang/dwz.camellias.photo/main/photos/26cd75ab-1807-4dd5-af9c-ae85df1c4f82/thumbnail.jpg"
+        }
+      ],
+      "catalogue": true,
+      "addedAt": "2026-12-20T03:08:47.846Z",
+      "notes": "",
+      "coverPhotoId": "a9819272-2f7c-4d88-8e39-176fd4259b1a"
     }
   ]
 }
